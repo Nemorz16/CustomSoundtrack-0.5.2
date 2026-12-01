@@ -16,6 +16,8 @@ Edit: Went through each of the skins to make the themes match better.
 
 Fixed: Field Player Overlay, double clicking when BGM tracks are selected now work as intended. Wait for the fade. If BGM is disabled in the F12 BepInEx menu, this will have to be enabled first.
 
+Fixed: Red and RedNew overlays on 01/12/2026 at 03:06. Both still had backgrounds, fixed and uploaded the new install as well as replaced these in the assets folder.
+
 Added: Preview voicelines, visible when you open the Field Player and the Debug menu is enabled. You can now block certain voicelines for automatic voicelines when injured or reloading. Saved list is available at 'BepInEx/config/CustomSoundtrack.VoiceBlacklist.txt'. Preview voicelines will only show the voicelines available for the voice you selected when you started your character.
 
 Added: Readme 0.5.2.txt. Less confusing guide to creating a custom skin and installing this mod.
